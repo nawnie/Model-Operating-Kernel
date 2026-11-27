@@ -68,10 +68,10 @@ The refocus does **not** require deleting the experimental code. It means the pu
 
 ## Quick start
 
-Install and run the test suite:
+Requires Python 3.10 or newer. Install the package and pytest, then run the test suite:
 
 ```powershell
-python -m pip install -e .
+python -m pip install -e . pytest
 python -m pytest -q
 ```
 
@@ -81,7 +81,7 @@ Route a request with the starter configuration:
 python run_mok.py "write Python to reverse a list"
 ```
 
-For actual local backends, copy and edit:
+For actual local backends, copy and edit the example configuration with your running endpoints and model names:
 
 ```text
 configs/real_experts.json
