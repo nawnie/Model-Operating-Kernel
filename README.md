@@ -43,6 +43,8 @@ The current refocus is deliberately narrow:
 7. **Record** the selected route, confidence, resource pressure, latency, failures, and fallback behavior.
 8. **Return a receipt** that a higher-level orchestrator can verify or reroute.
 
+For a rough VRAM estimate before configuring a local expert, use the [Model Fit Calculator](https://aiembeddedsystems.com/tools/model-fit/). Check the estimate against measured usage on your own backend.
+
 This makes MoK suitable as a specialist beneath [Shawn Core](https://github.com/nawnie/shawn-core-mcp): Shawn Core owns the whole user problem; MoK owns model/backend selection and resource-aware dispatch.
 
 Kairo can be registered as one expert when a task needs Kairo's evidence-oriented program reasoning. Kairo does not own model dispatch.
